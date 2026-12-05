@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Gen AI**
 
-- 👨‍💻 All of my projects are available at [https://portfolio-ashy-five-20.vercel.app/](https://portfolio-ashy-five-20.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://ah-portfolio-delta.vercel.app/](https://ah-portfolio-delta.vercel.app/)
 
 - 📫 How to reach me **hardikrana929@gmail.com**
 
